@@ -1,0 +1,16 @@
+# first-pass Phase 2 exploration (superseded by the model; see README)
+cad_analysis/
+so101_cad_side_top.png
+
+# MATLAB temporary / autosave files
+*.asv
+*.m~
+*.autosave
+*.mlx.bak
+slprj/
+codegen/
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
