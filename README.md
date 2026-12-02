@@ -150,3 +150,7 @@ addpath model cad_import tests
 so101_build_model(true);   % about 1 minute
 so101_validate             % check that everything still passes
 ```
+
+## License
+
+**All rights reserved** (see [LICENSE](LICENSE)). You are welcome to look at this project on GitHub. Copying, reusing, modifying or redistributing any part of it needs the author's written permission. The official SO-101 design data used here (TheRobotStudio/SO-ARM100) keeps its own Apache-2.0 license.
